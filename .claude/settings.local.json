@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter clean:*)",
+      "Bash(flutter pub:*)",
+      "Bash(pod install:*)",
+      "Bash(flutter build:*)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "WebSearch",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:stackoverflow.com)",
+      "WebFetch(domain:pub.dev)",
+      "WebFetch(domain:developers.google.com)",
+      "Bash(code .)",
+      "Bash(xcodebuild:*)",
+      "Bash(open ios/Runner.xcworkspace)",
+      "Bash(open Runner.xcworkspace)",
+      "Bash(git filter-branch:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(chmod:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(SRCROOT=/Users/birdblues/development/flutter-map-test/ios scripts/load_env_to_xcconfig.sh)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

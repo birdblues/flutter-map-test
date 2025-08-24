@@ -1,0 +1,6 @@
+{
+  "swift.sourcekit-lsp-path": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/sourcekit-lsp",
+  "files.associations": {
+    "*.swift": "swift"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "appTitle": "Flutter Demo",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "homePageTitle": "Flutter Demo Home Page",
+  "@homePageTitle": {
+    "description": "Home page title"
+  },
+  "counterText": "You have pushed the button this many times:",
+  "@counterText": {
+    "description": "Counter description text"
+  },
+  "incrementTooltip": "Increment",
+  "@incrementTooltip": {
+    "description": "Tooltip for increment button"
+  },
+  "mapTitle": "Map",
+  "@mapTitle": {
+    "description": "Map page title"
+  },
+  "currentLocation": "Current Location",
+  "@currentLocation": {
+    "description": "Current location button text"
+  },
+  "address": "Address",
+  "@address": {
+    "description": "Address label"
+  },
+  "coordinates": "Coordinates",
+  "@coordinates": {
+    "description": "Coordinates label"
+  },
+  "latitude": "Latitude",
+  "@latitude": {
+    "description": "Latitude label"
+  },
+  "longitude": "Longitude",
+  "@longitude": {
+    "description": "Longitude label"
+  },
+  "tapToSelectLocation": "Tap on the map to select a location",
+  "@tapToSelectLocation": {
+    "description": "Instruction text for map interaction"
+  },
+  "locationPermissionDenied": "Location permission denied",
+  "@locationPermissionDenied": {
+    "description": "Location permission denied message"
+  },
+  "locationPermissionRequired": "Location permission is required to use this feature",
+  "@locationPermissionRequired": {
+    "description": "Location permission required message"
+  },
+  "openSettings": "Open Settings",
+  "@openSettings": {
+    "description": "Open settings button text"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "appTitle": "플러터 데모",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "homePageTitle": "플러터 데모 홈 페이지",
+  "@homePageTitle": {
+    "description": "Home page title"
+  },
+  "counterText": "버튼을 누른 횟수:",
+  "@counterText": {
+    "description": "Counter description text"
+  },
+  "incrementTooltip": "증가",
+  "@incrementTooltip": {
+    "description": "Tooltip for increment button"
+  },
+  "mapTitle": "지도",
+  "@mapTitle": {
+    "description": "Map page title"
+  },
+  "currentLocation": "현재 위치",
+  "@currentLocation": {
+    "description": "Current location button text"
+  },
+  "address": "주소",
+  "@address": {
+    "description": "Address label"
+  },
+  "coordinates": "좌표",
+  "@coordinates": {
+    "description": "Coordinates label"
+  },
+  "latitude": "위도",
+  "@latitude": {
+    "description": "Latitude label"
+  },
+  "longitude": "경도",
+  "@longitude": {
+    "description": "Longitude label"
+  },
+  "tapToSelectLocation": "지도를 탭하여 위치를 선택하세요",
+  "@tapToSelectLocation": {
+    "description": "Instruction text for map interaction"
+  },
+  "locationPermissionDenied": "위치 권한이 거부되었습니다",
+  "@locationPermissionDenied": {
+    "description": "Location permission denied message"
+  },
+  "locationPermissionRequired": "이 기능을 사용하려면 위치 권한이 필요합니다",
+  "@locationPermissionRequired": {
+    "description": "Location permission required message"
+  },
+  "openSettings": "설정 열기",
+  "@openSettings": {
+    "description": "Open settings button text"
+  },
+  "cancel": "취소",
+  "@cancel": {
+    "description": "Cancel button text"
+  }
+}
